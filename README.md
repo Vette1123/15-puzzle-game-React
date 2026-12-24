@@ -32,4 +32,4 @@ npm start
 Then open [http://localhost:3000](http://localhost:3000).
 
 ## 🙌 Credits
-Built by [Mohamed Gado](https://mohamedgado.com).
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/15-puzzle-game-react)).
